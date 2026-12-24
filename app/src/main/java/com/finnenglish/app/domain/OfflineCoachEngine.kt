@@ -66,6 +66,10 @@ object OfflineCoachEngine {
             weaknesses += "当前有 ${input.dueCount} 个到期复习词待清理，堆积容易拉高遗忘率。"
             nextSteps += "今天优先完成至少 ${minOf(input.dueCount, 40)} 个到期复习词，再开新词。"
         }
+        if (input.weakWords.isNotEmpty()) {
+            val sample = input.weakWords.take(4).joinToString("、") { it.word }
+            nextSteps += "重点回看近期高频错词：$sample。"
+        }
         if (input.dailyMastered < (input.dailyTotal * 0.7).toInt()) {
             val pct = if (input.dailyTotal == 0) 0 else input.dailyMastered * 100 / input.dailyTotal
             weaknesses += "日常核心交流词掌握度为 $pct%（${input.dailyMastered}/${input.dailyTotal}），建议先把这一层打牢再猛冲六级。"
@@ -91,11 +95,6 @@ object OfflineCoachEngine {
             nextSteps += "将每日新词暂时调到 ${(input.dailyGoal * 0.75).toInt().coerceAtLeast(10)} 个，连续 3 天多做「中译英 + 听音辨词」。"
         }
 
-        if (input.weakWords.isNotEmpty()) {
-            val sample = input.weakWords.take(4).joinToString("、") { it.word }
-            nextSteps += "重点回看近期高频错词：$sample。"
-        }
-
         if (nextSteps.size < 3) {
             nextSteps += "有网时点击「AI 深度诊断并生成离线包」，把薄弱词和定制微对话同步到手机里断网继续练。"
         }
@@ -113,7 +112,7 @@ object OfflineCoachEngine {
             summary = summary,
             strengths = strengths,
             weaknesses = weaknesses.ifEmpty { listOf("当前各项指标非常均衡，继续保持每日输出即可。") },
-            nextSteps = nextSteps.take(4)
+            nextSteps = nextSteps.take(5)
         )
     }
 }
