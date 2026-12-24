@@ -310,7 +310,7 @@ fun SettingsScreen(
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        Text("关于 Finn学英语 v1.0.0", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+                        Text("关于 Finn学英语 v1.0.1", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
                         Text(
                             "专为「半年日常交流无障碍 + 一年六级词汇量」设计的离线优先学习工具。无广告、无账号强制登录，所有学习进度本地保存。",
                             style = MaterialTheme.typography.bodySmall,

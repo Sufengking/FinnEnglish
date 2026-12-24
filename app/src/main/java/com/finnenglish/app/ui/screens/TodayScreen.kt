@@ -77,7 +77,7 @@ fun TodayScreen(
     val cet6Pct = if (c.total > 0) (c.mastered * 100 / c.total) else 0
     val todayStudied = dashboard.todayLog.newWords + dashboard.todayLog.reviewedWords
     val recommendedTier = when {
-        c.dailyMastered < (c.dailyTotal * 0.85).toInt() -> "daily" to "日常核心"
+        c.dailyTotal == 0 || c.dailyMastered < (c.dailyTotal * 0.85).toInt() -> "daily" to "日常核心"
         c.cet4Mastered < (c.cet4Total * 0.85).toInt() -> "cet4" to "四级核心"
         else -> "cet6" to "六级进阶"
     }
