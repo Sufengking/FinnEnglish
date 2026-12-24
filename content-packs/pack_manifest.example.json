@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-24",
+  "description": "Finn学英语远端扩展内容包清单示例。你可以将此 JSON 及对应词包托管到 GitHub Releases / Raw 或任意 HTTPS 服务器，在 APP「AI教练 -> 在线同步」中填入清单地址即可增量下载并离线缓存。",
+  "packs": [
+    {
+      "id": "pack_business_demo",
+      "title": "商务与邮件高频词包（示例）",
+      "description": "精选商务沟通、谈判、汇报高频表达与场景",
+      "version": "1.0.0",
+      "wordCount": 1,
+      "scenarioCount": 0,
+      "words": [
+        {
+          "id": "biz_001",
+          "word": "deliverable",
+          "phoneticUs": "dɪ'lɪvərəbəl",
+          "phoneticUk": "dɪ'lɪvərəbəl",
+          "pos": "n/adj",
+          "meaning": "n. 可交付成果 | adj. 可交付的",
+          "level": "custom",
+          "phrases": [
+            { "e": "key deliverables", "z": "关键交付物" }
+          ],
+          "examples": [
+            { "e": "We listed all key deliverables in the project plan.", "z": "我们在项目计划中列出了所有关键交付成果。" }
+          ]
+        }
+      ],
+      "scenarios": []
+    }
+  ]
+}

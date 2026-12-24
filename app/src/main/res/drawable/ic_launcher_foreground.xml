@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Chat bubble base representing fluent daily speaking -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,30h40c6.63,0 12,5.37 12,12v22c0,6.63 -5.37,12 -12,12H49l-13,10c-1.1,0.84 -2.7,0.06 -2.7,-1.33V76H34c-6.63,0 -12,-5.37 -12,-12V42c0,-6.63 5.37,-12 12,-12z" />
+    <!-- Stylized geometric F -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M38,41h21v6H44.5v5.5H56v6H44.5V67H38V41z" />
+    <!-- Accent sound wave dots representing voice & AI coach -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M65,45.5a3,3 0,1 1,6 0v14a3,3 0,1 1,-6 0z" />
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M73.5,49.5a2.5,2.5 0,1 1,5 0v6a2.5,2.5 0,1 1,-5 0z" />
+</vector>

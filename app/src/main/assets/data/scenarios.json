@@ -1,0 +1,556 @@
+[
+  {
+    "id": "sc_01", "titleZh": "初次见面破冰", "titleEn": "First Meeting & Small Talk",
+    "phase": 1, "targetDay": 3, "category": "社交", "difficulty": 1,
+    "summary": "在咖啡馆或活动现场自然打招呼、介绍自己并展开轻松话题。",
+    "partnerName": "Alex", "partnerRole": "新认识的朋友",
+    "keyPatterns": [
+      {"en": "Nice to meet you. I'm Finn.", "zh": "很高兴认识你，我叫 Finn。"},
+      {"en": "What brings you here today?", "zh": "你今天怎么会来这儿？"},
+      {"en": "What do you do for a living?", "zh": "你是做什么工作的？"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Hi there! Is this seat taken?", "zh": "你好！这个座位有人吗？"},
+      {"speaker": "user", "en": "No, not at all. Feel free to sit here!", "zh": "没有，一点也没有，请随便坐！", "tip": "Feel free to... 是非常友好的日常邀请表达。", "choices": [
+        {"en": "No, not at all. Feel free to sit here!", "zh": "没关系，请坐！", "quality": 3, "feedback": "非常自然热情！"},
+        {"en": "No, sit.", "zh": "没有，坐。", "quality": 1, "feedback": "语法没错但偏生硬，加上 please 或 Feel free 更礼貌。"},
+        {"en": "Yes, nobody here.", "zh": "是的，没人。", "quality": 1, "feedback": "回答 Is this seat taken? 没人的时候应该说 No！"}
+      ]},
+      {"speaker": "ai", "en": "Thanks! I'm Alex, by the way. I love the music in this cafe.", "zh": "谢谢！对了，我叫 Alex。我很喜欢这家咖啡馆的音乐。"},
+      {"speaker": "user", "en": "Nice to meet you, Alex. I'm Finn. Yeah, it's really relaxing here.", "zh": "很高兴认识你，Alex。我叫 Finn。是啊，这里真的很放松。"},
+      {"speaker": "ai", "en": "Do you come here often?", "zh": "你经常来这儿吗？"},
+      {"speaker": "user", "en": "Pretty often on weekends. I like to read and study English here.", "zh": "周末挺常来的，我喜欢在这里看书和学英语。", "tip": "Pretty often 表示“挺经常”，比 always 更贴近日常。", "choices": [
+        {"en": "Pretty often on weekends. I like to read and study English here.", "zh": "周末常来看书学英语。", "quality": 3, "feedback": "表达完整且提供了新话题，方便对方接话！"},
+        {"en": "Yes, often.", "zh": "是的，经常。", "quality": 2, "feedback": "正确，但略短，加一点细节更容易聊下去。"},
+        {"en": "No speak English.", "zh": "不会说英语。", "quality": 1, "feedback": "可以说 I'm still learning English，更自信自然。"}
+      ]},
+      {"speaker": "ai", "en": "Oh, that's awesome! Your English sounds super natural already.", "zh": "哇，太棒了！你的英语听起来已经非常自然了。"},
+      {"speaker": "user", "en": "Thank you, that means a lot! I'm practicing every day.", "zh": "谢谢你，这对我鼓舞很大！我每天都在练习。"}
+    ]
+  },
+  {
+    "id": "sc_02", "titleZh": "咖啡馆点单", "titleEn": "Ordering at a Cafe",
+    "phase": 1, "targetDay": 8, "category": "餐饮", "difficulty": 1,
+    "summary": "熟练点饮品、定制冰量糖度和奶类，选择堂食或外带并付款。",
+    "partnerName": "Maya", "partnerRole": "咖啡师",
+    "keyPatterns": [
+      {"en": "Can I get a medium iced latte, please?", "zh": "请给我来一杯中杯冰拿铁。"},
+      {"en": "With oat milk and less sweet, please.", "zh": "麻烦换成燕麦奶，少糖。"},
+      {"en": "To go, please.", "zh": "外带，谢谢。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Hi! What can I get started for you today?", "zh": "你好！今天想点点什么？"},
+      {"speaker": "user", "en": "Hi, can I get a medium iced latte with oat milk, please?", "zh": "你好，请给我一杯中杯燕麦冰拿铁。", "tip": "点单用 Can I get... / I'll have... 比 I want... 更地道礼貌。", "choices": [
+        {"en": "Hi, can I get a medium iced latte with oat milk, please?", "zh": "中杯燕麦冰拿铁，谢谢。", "quality": 3, "feedback": "地道美式点单标准句！"},
+        {"en": "I want iced latte.", "zh": "我想要冰拿铁。", "quality": 1, "feedback": "偏直接，记得加上 cup size 和 please。"},
+        {"en": "Give me coffee now.", "zh": "现在给我咖啡。", "quality": 1, "feedback": "听起来像命令，改为 Could I have a coffee, please?"}
+      ]},
+      {"speaker": "ai", "en": "Sure thing! Would you like it sweetened?", "zh": "好的！需要加糖吗？"},
+      {"speaker": "user", "en": "Just half sweet, please. Less ice if possible.", "zh": "麻烦半糖，如果可以的话少冰。"},
+      {"speaker": "ai", "en": "Got it. Anything to eat with that? We have fresh croissants.", "zh": "明白。要搭配点吃的吗？我们有新鲜烤的可颂。"},
+      {"speaker": "user", "en": "Actually, I'll take one warm croissant too. Thanks!", "zh": "好啊，我也来一个加热的可颂，谢谢！"},
+      {"speaker": "ai", "en": "For here or to go?", "zh": "堂食还是外带？"},
+      {"speaker": "user", "en": "To go, please. Can I pay by card?", "zh": "外带，谢谢。可以刷卡吗？"}
+    ]
+  },
+  {
+    "id": "sc_03", "titleZh": "餐厅用餐与买单", "titleEn": "Dining Out & Paying the Bill",
+    "phase": 1, "targetDay": 15, "category": "餐饮", "difficulty": 1,
+    "summary": "从预约入座、询问招牌菜、说明饮食忌口到打包买单全流程。",
+    "partnerName": "Sam", "partnerRole": "餐厅服务员",
+    "keyPatterns": [
+      {"en": "Table for two, please.", "zh": "两位，谢谢。"},
+      {"en": "What do you recommend?", "zh": "你有什么推荐的菜吗？"},
+      {"en": "Could we have the check, please?", "zh": "麻烦买单。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Good evening! Welcome in. How many in your party?", "zh": "晚上好！欢迎光临，请问几位？"},
+      {"speaker": "user", "en": "Just two, please. Could we sit near the window?", "zh": "两位，我们可以坐靠窗的位置吗？"},
+      {"speaker": "ai", "en": "Of course, right this way. Here are your menus. Can I start you off with drinks?", "zh": "当然可以，这边请。这是菜单，要先点点喝的吗？"},
+      {"speaker": "user", "en": "Just two glasses of tap water with lemon for now, thanks.", "zh": "先来两杯柠檬白水吧，谢谢。", "tip": "tap water 在欧美餐厅通常是免费饮用水，sparkling water 是气泡水。"},
+      {"speaker": "ai", "en": "Are you ready to order, or do you need a few more minutes?", "zh": "准备好点菜了吗，还是需要再看几分钟？"},
+      {"speaker": "user", "en": "We're ready! What would you recommend for a first-timer?", "zh": "准备好了！第一次来吃有什么推荐吗？", "choices": [
+        {"en": "We're ready! What would you recommend for a first-timer?", "zh": "准备好了！第一次来有什么推荐？", "quality": 3, "feedback": "非常地道且自然！"},
+        {"en": "Ready. Tell me good food.", "zh": "好了，告诉我好吃的。", "quality": 1, "feedback": "可以用 What's your most popular dish? 会更自然。"},
+        {"en": "I don't know menu.", "zh": "我不懂菜单。", "quality": 1, "feedback": "可以说 Could you walk me through the specials?"}
+      ]},
+      {"speaker": "ai", "en": "Our grilled salmon is the most popular. And the mushroom pasta is great too.", "zh": "我们的烤三文鱼最受欢迎，蘑菇意面也很棒。"},
+      {"speaker": "user", "en": "Sounds delicious! One salmon and one pasta, please. Does either have peanuts?", "zh": "听起来很美味！一份三文鱼和一份意面。这两道菜里有花生吗？"}
+    ]
+  },
+  {
+    "id": "sc_04", "titleZh": "问路与乘坐地铁", "titleEn": "Asking for Directions & Subway",
+    "phase": 1, "targetDay": 22, "category": "出行", "difficulty": 1,
+    "summary": "礼貌询问最近车站、步行距离以及如何在地铁中正确换乘。",
+    "partnerName": "Claire", "partnerRole": "热心路人",
+    "keyPatterns": [
+      {"en": "Excuse me, how do I get to...?", "zh": "打扰一下，去……怎么走？"},
+      {"en": "Is it within walking distance?", "zh": "走路能到吗？"},
+      {"en": "Where should I transfer?", "zh": "我应该在哪里换乘？"}
+    ],
+    "turns": [
+      {"speaker": "user", "en": "Excuse me, could you tell me how to get to the City Museum?", "zh": "打扰一下，能告诉我怎么去城市博物馆吗？"},
+      {"speaker": "ai", "en": "Sure! Go straight down this street for two blocks, then turn left at the traffic light.", "zh": "当然！沿着这条街直走两个街区，然后在红绿灯处左转。"},
+      {"speaker": "user", "en": "Got it. Is it within walking distance, or should I take the subway?", "zh": "明白了，走路能到吗，还是应该坐地铁？", "choices": [
+        {"en": "Got it. Is it within walking distance, or should I take the subway?", "zh": "明白，走路能到吗还是坐地铁？", "quality": 3, "feedback": "简洁又准确！"},
+        {"en": "Walk okay or train?", "zh": "走路行还是火车？", "quality": 1, "feedback": "口语太碎了，记住 within walking distance 这个高频短语。"},
+        {"en": "Where is museum far?", "zh": "博物馆远吗？", "quality": 1, "feedback": "可以说 How far is the museum from here?"}
+      ]},
+      {"speaker": "ai", "en": "It's about a fifteen-minute walk, or just two stops on the Blue Line.", "zh": "走路大概十五分钟，或者坐蓝线只要两站。"},
+      {"speaker": "user", "en": "Oh, fifteen minutes is totally fine. Do I need to cross the bridge?", "zh": "哦，十五分钟完全没问题。我需要过那座桥吗？"},
+      {"speaker": "ai", "en": "Nope! Just stay on the right side of the road and you can't miss it.", "zh": "不用！只要沿着路的右侧走，你肯定不会错过的。", "tip": "You can't miss it 是指“非常显眼，肯定能看到”。"},
+      {"speaker": "user", "en": "Thank you so much for your help! Have a great afternoon.", "zh": "太感谢你的帮助了！祝你下午愉快。"},
+      {"speaker": "ai", "en": "You're very welcome! Enjoy the museum.", "zh": "不客气！祝你逛得开心。"}
+    ]
+  },
+  {
+    "id": "sc_05", "titleZh": "商场购物与换尺码", "titleEn": "Shopping & Trying On Clothes",
+    "phase": 1, "targetDay": 30, "category": "购物", "difficulty": 1,
+    "summary": "回应店员询问、寻找尺码与试衣间、确认折扣与退换货政策。",
+    "partnerName": "Emma", "partnerRole": "服装店员",
+    "keyPatterns": [
+      {"en": "I'm just looking around, thanks.", "zh": "我先随便看看，谢谢。"},
+      {"en": "Do you have this in a medium?", "zh": "这件有 M 码吗？"},
+      {"en": "What's your return policy?", "zh": "退换货政策是什么？"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Hello! Let me know if I can help you find anything today.", "zh": "你好！如果需要我帮忙找什么请随时告诉我。"},
+      {"speaker": "user", "en": "Thanks! Actually, do you have this jacket in a larger size?", "zh": "谢谢！对了，这件夹克有大一码的吗？"},
+      {"speaker": "ai", "en": "Let me check the stock for you. Yes, we have a large right here. Would you like to try it on?", "zh": "我帮你查一下库存。有的，这儿正好有 L 码。想试试看吗？"},
+      {"speaker": "user", "en": "Yes, please! Where are the fitting rooms?", "zh": "好的，谢谢！试衣间在哪里？"},
+      {"speaker": "ai", "en": "Right in the back, past the sneakers. How did it fit?", "zh": "就在最里面，过了运动鞋区就是。试着合身吗？"},
+      {"speaker": "user", "en": "It fits great! Is it on sale or full price?", "zh": "很合身！这件在打折还是原价？", "choices": [
+        {"en": "It fits great! Is it on sale or full price?", "zh": "很合身！打折还是原价？", "quality": 3, "feedback": "自然流畅，问清价格！"},
+        {"en": "Good. How money?", "zh": "好，多少钱？", "quality": 1, "feedback": "应该用 How much is it?"},
+        {"en": "Cheap or expensive?", "zh": "便宜还是贵？", "quality": 1, "feedback": "询问折扣可以说 Is there any discount on this?"}
+      ]},
+      {"speaker": "ai", "en": "Lucky you — it's twenty percent off this weekend, and returns are free within 30 days.", "zh": "你运气真好——这周末打八折，而且 30 天内免费退换。"},
+      {"speaker": "user", "en": "Awesome, I'll take it! Could you put the receipt inside the bag?", "zh": "太棒了，我买了！能把小票放进袋子里吗？"}
+    ]
+  },
+  {
+    "id": "sc_06", "titleZh": "打车与沟通路线", "titleEn": "Taking a Taxi or Rideshare",
+    "phase": 1, "targetDay": 38, "category": "出行", "difficulty": 1,
+    "summary": "核对上车信息、沟通目的地时间、调整空调与指定下车点。",
+    "partnerName": "David", "partnerRole": "网约车司机",
+    "keyPatterns": [
+      {"en": "Hi, are you picking up Finn?", "zh": "你好，你是来接 Finn 的吗？"},
+      {"en": "How long will it take with traffic?", "zh": "算上堵车大概要多久？"},
+      {"en": "You can drop me off right here.", "zh": "在这儿放我下来就行。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Hey, good morning! Pickup for Finn, heading to the airport?", "zh": "嗨，早上好！接 Finn，去机场对吧？"},
+      {"speaker": "user", "en": "Yes, that's right! Terminal 2, please.", "zh": "是的，没错！麻烦送我去二号航站楼。"},
+      {"speaker": "ai", "en": "No problem. Let me help put your suitcase in the trunk.", "zh": "没问题，我帮你把行李箱放后备箱。"},
+      {"speaker": "user", "en": "Thank you! How long do you think it'll take with morning traffic?", "zh": "谢谢！你觉得算上早高峰堵车大概要多久？", "tip": "trunk 是美式“后备箱”，英式常用 boot。"},
+      {"speaker": "ai", "en": "Probably around thirty-five minutes if we take the highway.", "zh": "如果走高速的话大概三十五分钟。"},
+      {"speaker": "user", "en": "That works great. Would you mind turning the AC down a little bit?", "zh": "那太好了。能麻烦把空调调低一点点吗？"},
+      {"speaker": "ai", "en": "Sure thing, just let me know if you want it warmer.", "zh": "没问题，觉得冷再跟我说。"},
+      {"speaker": "user", "en": "We're here — right next to Gate B is perfect. Thank you!", "zh": "到了——就在 B 门旁边停就好。谢谢你！"}
+    ]
+  },
+  {
+    "id": "sc_07", "titleZh": "超市采购与结账", "titleEn": "Grocery Shopping & Checkout",
+    "phase": 1, "targetDay": 46, "category": "购物", "difficulty": 1,
+    "summary": "寻找货架、询问新鲜食材与保质期，在收银台顺畅结账。",
+    "partnerName": "Liam", "partnerRole": "超市员工",
+    "keyPatterns": [
+      {"en": "Which aisle is the pasta in?", "zh": "意面在哪个货架通道？"},
+      {"en": "Do you need a bag?", "zh": "你需要购物袋吗？"},
+      {"en": "I brought my own tote bag.", "zh": "我自己带了帆布袋。"}
+    ],
+    "turns": [
+      {"speaker": "user", "en": "Excuse me, which aisle can I find olive oil in?", "zh": "打扰一下，橄榄油在哪个通道？"},
+      {"speaker": "ai", "en": "Olive oil is in aisle 5, right next to the sauces and vinegar.", "zh": "橄榄油在 5 号通道，就在酱料和醋旁边。"},
+      {"speaker": "user", "en": "Great, thanks! Do you also sell fresh basil?", "zh": "太好了，谢谢！你们卖新鲜罗勒叶吗？"},
+      {"speaker": "ai", "en": "Yes, in the produce section at the front near the herbs.", "zh": "有的，在前面生鲜区的香草架附近。"},
+      {"speaker": "user", "en": "Perfect! (At checkout) Hi, I brought my own reusable bag.", "zh": "太好了！（结账时）你好，我自己带了环保袋。"},
+      {"speaker": "ai", "en": "Awesome, thank you! Would you like your receipt printed or emailed?", "zh": "太棒了！小票需要打印还是发邮箱？"},
+      {"speaker": "user", "en": "Printed, please. Also, can I tap to pay with my phone?", "zh": "麻烦打印一下。还有，我可以用手机碰一碰付款吗？", "tip": "tap to pay 是海外最常用的手机/信用卡非接触支付说法。"},
+      {"speaker": "ai", "en": "Of course, just tap whenever you're ready!", "zh": "当然可以，准备好直接碰一下就行！"}
+    ]
+  },
+  {
+    "id": "sc_08", "titleZh": "没听清与请求重复", "titleEn": "Clarifying & Asking to Slow Down",
+    "phase": 1, "targetDay": 55, "category": "社交", "difficulty": 1,
+    "summary": "克服开口焦虑，学会在听不懂、语速快或卡词时优雅掌控对话节奏。",
+    "partnerName": "Rachel", "partnerRole": "语言伙伴",
+    "keyPatterns": [
+      {"en": "Could you say that again a bit slower?", "zh": "能稍微慢一点再说一遍吗？"},
+      {"en": "What do you mean by...?", "zh": "你说的……是什么意思？"},
+      {"en": "Let me try to explain it another way.", "zh": "我换个方式解释一下。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "We're heading over to the pop-up market later, wanna tag along?", "zh": "我们晚点要去快闪市集，要不要一起去？"},
+      {"speaker": "user", "en": "Sorry, I didn't catch that last phrase. What does 'tag along' mean?", "zh": "抱歉，我没听清最后一个词组。tag along 是什么意思？", "choices": [
+        {"en": "Sorry, I didn't catch that last phrase. What does 'tag along' mean?", "zh": "抱歉没听清，tag along 是什么意思？", "quality": 3, "feedback": "超自信的高阶沟通技巧！"},
+        {"en": "What? No understand.", "zh": "啥？听不懂。", "quality": 1, "feedback": "别慌，用 Sorry, could you repeat that? 会更礼貌。"},
+        {"en": "Yes, ok.", "zh": "好，行。", "quality": 1, "feedback": "没听懂时不要盲目说 yes，勇敢澄清！"}
+      ]},
+      {"speaker": "ai", "en": "Oh, it just means 'come with us'! Sorry for speaking too fast.", "zh": "哦，它的意思就是“跟我们一起来”！抱歉我说太快了。"},
+      {"speaker": "user", "en": "No worries at all! That's actually a really useful expression.", "zh": "一点关系也没有！这个表达其实特别实用。"},
+      {"speaker": "ai", "en": "So are you free around four o'clock?", "zh": "那你四点左右有空吗？"},
+      {"speaker": "user", "en": "Just to confirm — four o'clock near the park entrance?", "zh": "确认一下——是四点在公园入口附近吗？"},
+      {"speaker": "ai", "en": "Exactly! I'll text you the pin in a minute.", "zh": "没错！我一会儿把定位发你。"},
+      {"speaker": "user", "en": "Sounds like a plan! See you at four.", "zh": "就这么定了！四点见。"}
+    ]
+  },
+
+  {
+    "id": "sc_09", "titleZh": "机场值机与过海关", "titleEn": "Airport Check-in & Immigration",
+    "phase": 2, "targetDay": 66, "category": "旅行", "difficulty": 2,
+    "summary": "顺畅办理托运、选座，并从容回答海关官员关于出行目的和行程的提问。",
+    "partnerName": "Officer Lee", "partnerRole": "海关工作人员",
+    "keyPatterns": [
+      {"en": "Here is my passport and return ticket.", "zh": "这是我的护照和返程机票。"},
+      {"en": "I'm visiting for tourism.", "zh": "我是来旅游的。"},
+      {"en": "I'll be staying for ten days.", "zh": "我会待十天。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Next, please. Passport and boarding pass, thank you.", "zh": "下一位请上前，出示护照和登机牌。"},
+      {"speaker": "user", "en": "Good afternoon. Here you go.", "zh": "下午好，给你。"},
+      {"speaker": "ai", "en": "What's the purpose of your visit?", "zh": "你这次访问的目的是什么？"},
+      {"speaker": "user", "en": "I'm here for sightseeing and visiting a friend for ten days.", "zh": "我来这里是观光旅游和拜访朋友，一共待十天。", "choices": [
+        {"en": "I'm here for sightseeing and visiting a friend for ten days.", "zh": "旅游加看朋友，待十天。", "quality": 3, "feedback": "简洁明了，信息完整！"},
+        {"en": "Play and walk.", "zh": "玩和走路。", "quality": 1, "feedback": "过海关要用正式一点的词：tourism / sightseeing / vacation。"},
+        {"en": "Maybe stay long time.", "zh": "可能待很久。", "quality": 1, "feedback": "一定要给出明确的返程时间。"}
+      ]},
+      {"speaker": "ai", "en": "Where will you be staying?", "zh": "你住在哪里？"},
+      {"speaker": "user", "en": "At the Harbor View Hotel downtown. I have the booking confirmation right here.", "zh": "住在市中心的 Harbor View 酒店，我这里有预订确认单。"},
+      {"speaker": "ai", "en": "Are you carrying any fresh food or large amounts of cash?", "zh": "你有携带新鲜食品或大量现金吗？"},
+      {"speaker": "user", "en": "No, just personal belongings and a few packaged snacks.", "zh": "没有，只有个人物品和几包密封零食。"}
+    ]
+  },
+  {
+    "id": "sc_10", "titleZh": "酒店入住与需求沟通", "titleEn": "Hotel Check-in & Requests",
+    "phase": 2, "targetDay": 74, "category": "旅行", "difficulty": 2,
+    "summary": "办理酒店入住、要求高楼层安静房、询问早餐 Wi-Fi 以及反馈房间问题。",
+    "partnerName": "Hannah", "partnerRole": "酒店前台",
+    "keyPatterns": [
+      {"en": "I have a reservation under the name Finn.", "zh": "我用 Finn 这个名字预订了房间。"},
+      {"en": "Could I get a quiet room if available?", "zh": "如果有的话能给我安排安静点的房间吗？"},
+      {"en": "Is late checkout possible?", "zh": "可以延迟退房吗？"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Welcome to Riverside Hotel! Checking in?", "zh": "欢迎光临 Riverside 酒店！办理入住吗？"},
+      {"speaker": "user", "en": "Yes, I have a reservation under Finn for three nights.", "zh": "是的，我预订了三晚，名字是 Finn。"},
+      {"speaker": "ai", "en": "I see it here. Could I see your ID and a credit card for incidentals?", "zh": "找到了，请出示您的证件和一张信用卡用于押金。"},
+      {"speaker": "user", "en": "Sure. By the way, could I get a quiet room on a higher floor?", "zh": "好的。对了，如果有的话能安排高楼层安静点的房间吗？", "tip": "incidentals 指押金或房间内额外杂费。"},
+      {"speaker": "ai", "en": "Let me check — yes, Room 1208 faces the garden and is very quiet.", "zh": "我查一下——有的，1208 号房朝花园，非常安静。"},
+      {"speaker": "user", "en": "That's wonderful! What time is breakfast served?", "zh": "太好了！请问早餐几点供应？"},
+      {"speaker": "ai", "en": "From 6:30 to 10:00 AM on the second floor. The Wi-Fi password is on your key sleeve.", "zh": "二楼早上六点半到十点，Wi-Fi 密码写在房卡套上。"},
+      {"speaker": "user", "en": "Got it, thank you! Also, would it be possible to store my bag after checkout?", "zh": "明白，谢谢！另外退房后可以寄存行李吗？"}
+    ]
+  },
+  {
+    "id": "sc_11", "titleZh": "诊所看病与描述症状", "titleEn": "Seeing a Doctor",
+    "phase": 2, "targetDay": 82, "category": "健康", "difficulty": 2,
+    "summary": "清楚表达不适症状、持续时间、过敏史，并听懂医嘱和用药方式。",
+    "partnerName": "Dr. Patel", "partnerRole": "全科医生",
+    "keyPatterns": [
+      {"en": "I've had a sore throat since yesterday.", "zh": "我从昨天开始嗓子疼。"},
+      {"en": "I'm allergic to penicillin.", "zh": "我对青霉素过敏。"},
+      {"en": "How often should I take this?", "zh": "这个药多久吃一次？"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Hi Finn, what seems to be bothering you today?", "zh": "嗨 Finn，今天哪里不舒服？"},
+      {"speaker": "user", "en": "I've had a sore throat, a cough, and a slight fever since yesterday morning.", "zh": "我从昨天早上开始嗓子疼、咳嗽，还有点低烧。"},
+      {"speaker": "ai", "en": "Have you taken any medication so far, and do you have any drug allergies?", "zh": "你目前吃过药了吗？有任何药物过敏史吗？"},
+      {"speaker": "user", "en": "Just some warm water and vitamin C. I don't have any known allergies.", "zh": "只喝了温水和维 C，目前没有已知过敏史。", "choices": [
+        {"en": "Just some warm water and vitamin C. I don't have any known allergies.", "zh": "只喝温水和维 C，没有过敏。", "quality": 3, "feedback": "清楚专业，医生一下就能判断！"},
+        {"en": "No medicine, no problem.", "zh": "没药没问题。", "quality": 1, "feedback": "过敏史非常重要，要明确说 I have no drug allergies 或 I'm allergic to..."},
+        {"en": "Yes, fever bad.", "zh": "对，发烧不好。", "quality": 1, "feedback": "没有回答关于药物和过敏的问题。"}
+      ]},
+      {"speaker": "ai", "en": "Okay, let me check your throat and temperature. It looks like a mild viral infection.", "zh": "好的，我检查一下你的嗓子和体温，看起来是轻微的病毒感染。"},
+      {"speaker": "user", "en": "Do I need antibiotics, or just rest and fluids?", "zh": "我需要用抗生素吗，还是休息多喝水就行？"},
+      {"speaker": "ai", "en": "Just rest, plenty of fluids, and these throat lozenges every four hours.", "zh": "只需要休息、多喝水，以及每四小时含一片这个润喉糖。"},
+      {"speaker": "user", "en": "Thanks, Doctor. When should I come back if it doesn't improve?", "zh": "谢谢医生。如果没好转我什么时候应该复诊？"}
+    ]
+  },
+  {
+    "id": "sc_12", "titleZh": "租房看房与报修", "titleEn": "Renting an Apartment & Repairs",
+    "phase": 2, "targetDay": 90, "category": "生活", "difficulty": 2,
+    "summary": "向房东了解房租、水电账单、交通和设施，以及设备故障时清晰报修。",
+    "partnerName": "Mark", "partnerRole": "房东",
+    "keyPatterns": [
+      {"en": "Are utilities included in the rent?", "zh": "房租包含水电燃气费吗？"},
+      {"en": "How long is the lease term?", "zh": "租期是多久？"},
+      {"en": "The heater isn't working properly.", "zh": "暖气工作不太正常。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Welcome! Feel free to look around. The kitchen was renovated last year.", "zh": "欢迎！请随便看，厨房是去年刚翻新的。"},
+      {"speaker": "user", "en": "It's super bright and clean! Are utilities included in the monthly rent?", "zh": "非常明亮干净！请问月租包含水电煤网吗？"},
+      {"speaker": "ai", "en": "Water and trash are included, while electricity and internet are separate.", "zh": "包水费和垃圾费，电费和网费需要另外算。"},
+      {"speaker": "user", "en": "Got it. About how much do those usually run per month?", "zh": "明白了，那些通常每个月大概要多少钱？", "tip": "how much does it run 是美式口语“大概花多少钱”的地道说法。"},
+      {"speaker": "ai", "en": "Usually around eighty to a hundred dollars combined.", "zh": "加起来通常八十到一百美元左右。"},
+      {"speaker": "user", "en": "That sounds reasonable. If something breaks, like the AC, who should I contact?", "zh": "挺合理的。如果空调之类的东西坏了，我该联系谁？"},
+      {"speaker": "ai", "en": "Just text me directly and I'll send a technician within 24 hours.", "zh": "直接发短信给我就行，我会在 24 小时内派维修师傅。"},
+      {"speaker": "user", "en": "Awesome. Could I review a copy of the lease before deciding tonight?", "zh": "太好了，今晚决定前我能先看一下租房合同吗？"}
+    ]
+  },
+  {
+    "id": "sc_13", "titleZh": "谈论兴趣与周末计划", "titleEn": "Hobbies & Weekend Plans",
+    "phase": 2, "targetDay": 98, "category": "社交", "difficulty": 2,
+    "summary": "告别只会说 I like reading，用生动细节聊爱好、运动与周末约活动。",
+    "partnerName": "Chloe", "partnerRole": "朋友",
+    "keyPatterns": [
+      {"en": "I'm really into hiking lately.", "zh": "我最近特别迷徒步。"},
+      {"en": "It helps me clear my head.", "zh": "这能帮我放空思绪。"},
+      {"en": "Count me in!", "zh": "算我一个！"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Any fun plans for the weekend, Finn?", "zh": "Finn，这周末有什么好玩的安排吗？"},
+      {"speaker": "user", "en": "Not yet! I've really been into hiking lately, so maybe I'll hit a trail.", "zh": "还没定呢！我最近特别迷徒步，也许会去爬条山路。"},
+      {"speaker": "ai", "en": "Oh cool! I didn't know you liked hiking. Do you go with friends?", "zh": "哇好酷！没想到你喜欢徒步。你一般跟朋友去吗？"},
+      {"speaker": "user", "en": "Sometimes, or solo when I just want to clear my head and enjoy nature.", "zh": "有时候跟朋友，想放空解压、亲近自然的时候也会一个人去。"},
+      {"speaker": "ai", "en": "A few of us are actually hiking up East Ridge on Sunday morning. Want to join?", "zh": "我们几个人周日早上刚好要去 East Ridge 徒步，要一起来吗？"},
+      {"speaker": "user", "en": "That sounds awesome! Count me in. What time are you leaving?", "zh": "听起来太棒了！算我一个，你们几点出发？", "choices": [
+        {"en": "That sounds awesome! Count me in. What time are you leaving?", "zh": "太棒了算我一个！几点出发？", "quality": 3, "feedback": "热情又实用，直接敲定细节！"},
+        {"en": "I want go.", "zh": "我想去。", "quality": 1, "feedback": "可以升级为 I'd love to join!"},
+        {"en": "Yes, Sunday.", "zh": "嗯，周日。", "quality": 2, "feedback": "太简略了，多回应一下情绪更自然。"}
+      ]},
+      {"speaker": "ai", "en": "Around 8 AM. Bring plenty of water and a light jacket.", "zh": "八点左右，记得多带点水和一件薄外套。"},
+      {"speaker": "user", "en": "Will do! Looking forward to it.", "zh": "好的！非常期待。"}
+    ]
+  },
+  {
+    "id": "sc_14", "titleZh": "礼貌拒绝与改约时间", "titleEn": "Politely Declining & Rescheduling",
+    "phase": 2, "targetDay": 106, "category": "社交", "difficulty": 2,
+    "summary": "高情商拒绝不方便参加的邀约，并给出真诚理由与替代时间。",
+    "partnerName": "Jason", "partnerRole": "朋友",
+    "keyPatterns": [
+      {"en": "I'd love to, but I already have plans.", "zh": "我很想去，但我已经有安排了。"},
+      {"en": "Can we take a rain check?", "zh": "我们能改天再约吗？"},
+      {"en": "How about next Wednesday instead?", "zh": "改到下周三怎么样？"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Hey! We're grabbing dinner downtown tonight. Wanna come?", "zh": "嘿！我们今晚在市中心聚餐，来不来？"},
+      {"speaker": "user", "en": "I'd love to, but I already have a tight deadline to finish tonight.", "zh": "我真的很想去，但今晚有个很紧的截止任务要赶完。"},
+      {"speaker": "ai", "en": "No worries, totally understand! How's your week looking otherwise?", "zh": "没关系，完全理解！你这周其他时间怎么样？"},
+      {"speaker": "user", "en": "Can I take a rain check? How about Friday evening instead?", "zh": "能改天再约吗？改到周五晚上怎么样？", "tip": "take a rain check 是超地道的“这次去不了，下次补上”！"},
+      {"speaker": "ai", "en": "Friday works for me! Let's try that new Thai place.", "zh": "周五可以！我们去试试那家新开的泰国菜吧。"},
+      {"speaker": "user", "en": "Sounds great! Should I book a table around 7?", "zh": "太好了！我订七点左右的位子吗？"},
+      {"speaker": "ai", "en": "Yeah, 7 PM is perfect. Good luck wrapping up tonight!", "zh": "嗯，七点正合适。祝你今晚顺利收尾！"},
+      {"speaker": "user", "en": "Thanks a lot! I'll text you on Friday afternoon to confirm.", "zh": "谢啦！我周五下午发消息跟你确认。"}
+    ]
+  },
+  {
+    "id": "sc_15", "titleZh": "银行办业务与卡片问题", "titleEn": "At the Bank & Card Issues",
+    "phase": 2, "targetDay": 114, "category": "生活", "difficulty": 2,
+    "summary": "处理银行卡被冻结、查询手续费、兑换现金或挂失新卡。",
+    "partnerName": "Nina", "partnerRole": "银行柜员",
+    "keyPatterns": [
+      {"en": "My card was declined at a store.", "zh": "我的卡在店里刷不过。"},
+      {"en": "I'd like to report a lost card.", "zh": "我想挂失一张卡片。"},
+      {"en": "Are there any foreign transaction fees?", "zh": "会有境外交易手续费吗？"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Good morning, how can I help you today?", "zh": "早上好，今天有什么可以帮您？"},
+      {"speaker": "user", "en": "Hi, my debit card was declined earlier even though I have enough balance.", "zh": "你好，我刚才余额充足但借记卡却刷不过去了。"},
+      {"speaker": "ai", "en": "Oh, that sometimes happens with fraud alerts. Did you recently travel?", "zh": "哦，触发风控提醒时偶尔会这样。您最近有出差或旅行吗？"},
+      {"speaker": "user", "en": "Yes, I just arrived from abroad two days ago.", "zh": "是的，我两天前刚从国外到这儿。"},
+      {"speaker": "ai", "en": "That explains it! Let me verify your ID and unlock the card right now.", "zh": "那就说得通了！我核验一下您的证件，马上帮您解除锁定。"},
+      {"speaker": "user", "en": "Thank you! Are there any extra fees for using it here?", "zh": "谢谢！在这里刷卡会有额外手续费吗？"},
+      {"speaker": "ai", "en": "Just a small 1% foreign transaction fee, and ATM withdrawals have a flat fee.", "zh": "只有 1% 的境外交易费，ATM 取现有固定手续费。"},
+      {"speaker": "user", "en": "Good to know. Thanks for sorting that out so quickly!", "zh": "了解啦，谢谢您这么快帮我搞定！"}
+    ]
+  },
+  {
+    "id": "sc_16", "titleZh": "健身房与日常习惯", "titleEn": "Fitness & Building Habits",
+    "phase": 2, "targetDay": 120, "category": "生活", "difficulty": 2,
+    "summary": "咨询课程与会员卡，自然聊聊锻炼习惯、睡眠与自我提升。",
+    "partnerName": "Leo", "partnerRole": "健身教练",
+    "keyPatterns": [
+      {"en": "I'm trying to get into a regular routine.", "zh": "我在努力养成规律的习惯。"},
+      {"en": "I usually work out three times a week.", "zh": "我通常一周锻炼三次。"},
+      {"en": "What membership options do you offer?", "zh": "你们有哪些会员套餐？"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Hey, welcome! Are you looking for a day pass or a monthly membership?", "zh": "嗨，欢迎！你想办次卡还是月卡会员？"},
+      {"speaker": "user", "en": "I'm interested in a monthly plan. What options do you offer?", "zh": "我想了解一下月卡，你们有哪些方案？"},
+      {"speaker": "ai", "en": "Our basic plan covers gym access, and the plus plan includes group classes.", "zh": "基础卡可以使用器械，进阶卡还包含团课。"},
+      {"speaker": "user", "en": "Nice! I'm trying to build a steady habit — maybe three evenings a week.", "zh": "不错！我想养成稳定的习惯——大概每周三个晚上。"},
+      {"speaker": "ai", "en": "That's a great pace. Consistency always beats intensity at the beginning.", "zh": "这个节奏很棒。刚开始时坚持永远比猛练更重要。"},
+      {"speaker": "user", "en": "I totally agree! Could I try a quick tour before signing up?", "zh": "我完全同意！报名之前能带我简单参观一下吗？"},
+      {"speaker": "ai", "en": "Sure thing, follow me. We have a quiet stretching zone upstairs too.", "zh": "当然，跟我来。楼上还有一个安静的拉伸区。"},
+      {"speaker": "user", "en": "Oh, I love that! Is there any cancellation fee if I travel for work?", "zh": "哦，我很喜欢！如果出差的话可以暂停或取消吗？"}
+    ]
+  },
+
+  {
+    "id": "sc_17", "titleZh": "英文面试自我介绍", "titleEn": "Job Interview Introduction",
+    "phase": 3, "targetDay": 130, "category": "职场", "difficulty": 3,
+    "summary": "结构化介绍自己的背景、亮点成果与应聘动机，稳健应对面试官追问。",
+    "partnerName": "Grace", "partnerRole": "招聘经理",
+    "keyPatterns": [
+      {"en": "I have five years of experience in...", "zh": "我在……领域有五年经验。"},
+      {"en": "One project I'm really proud of is...", "zh": "一个让我很自豪的项目是……"},
+      {"en": "What excites me about this role is...", "zh": "这个职位最吸引我的地方在于……"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Thanks for making the time, Finn. Could you tell me a little about yourself?", "zh": "感谢抽出时间，Finn。能简单介绍一下你自己吗？"},
+      {"speaker": "user", "en": "Of course! I have several years of engineering experience focusing on reliable product delivery.", "zh": "当然！我有多年工程开发经验，专注于可靠的产品交付。"},
+      {"speaker": "ai", "en": "What's a challenge you solved recently that you're proud of?", "zh": "最近有什么你解决过并引以为豪的挑战吗？"},
+      {"speaker": "user", "en": "I redesigned our testing workflow, which cut debugging time nearly in half.", "zh": "我重构了测试流程，让调试排查时间几乎缩短了一半。", "choices": [
+        {"en": "I redesigned our testing workflow, which cut debugging time nearly in half.", "zh": "重构测试流程，排查时间减半。", "quality": 3, "feedback": "用具体行动和量化结果说话，面试满分！"},
+        {"en": "I worked very hard on a bug.", "zh": "我很努力修了一个 bug。", "quality": 1, "feedback": "缺乏具体动作和结果，尽量用 STAR 法则！"},
+        {"en": "Everything was easy for me.", "zh": "所有事对我都很简单。", "quality": 1, "feedback": "避免空泛表述，展示解决真实问题的过程。"}
+      ]},
+      {"speaker": "ai", "en": "That's impressive impact! Why are you interested in joining our team?", "zh": "这个成果很有影响力！为什么想加入我们团队呢？"},
+      {"speaker": "user", "en": "I admire how your team balances innovation with quality, and I'd love to contribute directly.", "zh": "我很欣赏你们团队兼顾创新与质量，希望能直接贡献自己的力量。"},
+      {"speaker": "ai", "en": "Do you have any questions for me?", "zh": "你有什么问题想问我吗？"},
+      {"speaker": "user", "en": "Yes — what would success look like in the first ninety days for this role?", "zh": "有的——这个岗位在前 90 天做到什么样算成功？"}
+    ]
+  },
+  {
+    "id": "sc_18", "titleZh": "远程会议与进度同步", "titleEn": "Remote Standup & Project Sync",
+    "phase": 3, "targetDay": 140, "category": "职场", "difficulty": 3,
+    "summary": "流畅主持或参加英文站会，汇报进展、暴露阻塞、申请延期并收尾。",
+    "partnerName": "Tom", "partnerRole": "团队负责人",
+    "keyPatterns": [
+      {"en": "We're right on track to finish by Friday.", "zh": "我们进度正常，周五前能完成。"},
+      {"en": "I'm currently blocked by...", "zh": "我目前卡在……上面。"},
+      {"en": "I'll send a quick recap after the call.", "zh": "会后我会发一份简要纪要。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Morning everyone! Finn, could you give us a quick update on your module?", "zh": "大家早上好！Finn，能快速同步一下你负责的模块吗？"},
+      {"speaker": "user", "en": "Sure! The core feature is done, and I'm running integration tests today.", "zh": "没问题！核心功能已经完成，今天正在跑集成测试。"},
+      {"speaker": "ai", "en": "Any blockers we should know about?", "zh": "有什么需要我们关注的阻塞问题吗？"},
+      {"speaker": "user", "en": "Actually, yes — I'm waiting for the updated specs from the partner team.", "zh": "还真有一个——我在等合作团队发来的更新规格文档。"},
+      {"speaker": "ai", "en": "Got it, I'll ping them right after this call. Do we still hit Friday's deadline?", "zh": "明白，会后我马上催一下他们。周五的截止时间还能赶上吗？"},
+      {"speaker": "user", "en": "If we get the specs by noon, we're on track. Otherwise, we may need one extra day.", "zh": "如果中午前拿到就没问题；否则可能需要多一天缓冲。", "tip": "用 If..., we're on track. Otherwise... 既专业又留出合理预期。"},
+      {"speaker": "ai", "en": "Fair enough. Let's wrap up and align again tomorrow morning.", "zh": "很合理。我们先收个尾，明早再对一次。"},
+      {"speaker": "user", "en": "Sounds good! I'll drop a short summary in the team chat.", "zh": "好的！我把简要总结发到团队群里。"}
+    ]
+  },
+  {
+    "id": "sc_19", "titleZh": "电话沟通与预约改期", "titleEn": "Phone Calls & Appointments",
+    "phase": 3, "targetDay": 148, "category": "职场", "difficulty": 3,
+    "summary": "克服纯听觉无表情的英文电话恐惧，高效确认时间、拼写信息与留言。",
+    "partnerName": "Kelly", "partnerRole": "前台助理",
+    "keyPatterns": [
+      {"en": "I'm calling to confirm my appointment.", "zh": "我打电话是为了确认我的预约。"},
+      {"en": "Could you spell that out for me?", "zh": "能帮我逐字母拼读一下吗？"},
+      {"en": "What's the best email to reach you?", "zh": "联系你最好的邮箱是什么？"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Good afternoon, Northside Clinic. How may I assist you?", "zh": "下午好，Northside 诊所，请问有什么可以帮您？"},
+      {"speaker": "user", "en": "Hi, I'm calling to reschedule my appointment originally set for Tuesday.", "zh": "你好，我打电话想改期我原本周二的预约。"},
+      {"speaker": "ai", "en": "Of course. Could you spell your last name for me, please?", "zh": "当然可以，能帮我拼一下您的姓氏吗？"},
+      {"speaker": "user", "en": "Sure, it's F-I-N-N. Finn.", "zh": "好的，F-I-N-N，Finn。"},
+      {"speaker": "ai", "en": "Thank you. I have Thursday at 10:30 AM or Friday at 2:00 PM available.", "zh": "谢谢。目前周四上午 10:30 或者周五下午 2:00 有空档。"},
+      {"speaker": "user", "en": "Thursday at 10:30 works great! Could you send a confirmation email?", "zh": "周四 10:30 很好！能发一封确认邮件吗？"},
+      {"speaker": "ai", "en": "Absolutely, I'll send that right over. Anything else today?", "zh": "没问题，我马上发。还有其他需要帮忙的吗？"},
+      {"speaker": "user", "en": "That's everything. Thanks for your help, goodbye!", "zh": "就这些了，谢谢你的帮忙，再见！"}
+    ]
+  },
+  {
+    "id": "sc_20", "titleZh": "职场邮件与需求澄清", "titleEn": "Clarifying Requirements",
+    "phase": 3, "targetDay": 156, "category": "职场", "difficulty": 3,
+    "summary": "面对模糊需求时，精准提问确认范围、优先级和交付标准。",
+    "partnerName": "Daniel", "partnerRole": "产品经理",
+    "keyPatterns": [
+      {"en": "Just to make sure we're on the same page...", "zh": "确认一下我们理解一致……"},
+      {"en": "What's the trade-off between speed and scope?", "zh": "在速度和范围之间怎么权衡？"},
+      {"en": "Let's prioritize the must-haves first.", "zh": "我们先聚焦最核心的必选项。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "Hey Finn, could we squeeze one more dashboard chart into this release?", "zh": "嘿 Finn，这版本能再塞一个数据看板图表吗？"},
+      {"speaker": "user", "en": "We can look at it — just to make sure we're on the same page, what's the top priority?", "zh": "可以评估——先对齐一下，目前最高优先级是什么？"},
+      {"speaker": "ai", "en": "The offline sync stability definitely comes first, then the chart.", "zh": "离线同步稳定性肯定排第一，其次才是图表。"},
+      {"speaker": "user", "en": "Then I'd recommend shipping stability first and putting the chart in the next sprint.", "zh": "那我建议先保稳定性上线，把图表放到下一迭代。"},
+      {"speaker": "ai", "en": "What's the risk if we try to do both this week?", "zh": "如果这周两件事一起做会有什么风险？"},
+      {"speaker": "user", "en": "Testing time would be squeezed, which raises the chance of regressions.", "zh": "测试时间会被压缩，回归出错的概率会上升。", "choices": [
+        {"en": "Testing time would be squeezed, which raises the chance of regressions.", "zh": "测试时间压缩，回归风险上升。", "quality": 3, "feedback": "非常专业地用风险而非情绪说服对方！"},
+        {"en": "Too busy, cannot do.", "zh": "太忙，做不了。", "quality": 1, "feedback": "职场拒绝要给出客观影响和替代方案。"},
+        {"en": "Maybe okay, I try.", "zh": "也许行吧，我试试。", "quality": 1, "feedback": "风险没有暴露清楚，后期容易背锅。"}
+      ]},
+      {"speaker": "ai", "en": "Good call. Let's keep the scope clean and schedule the chart for next week.", "zh": "说得对。那我们保持范围干净，把图表排到下周。"},
+      {"speaker": "user", "en": "Appreciate it! I'll update the ticket so everyone has visibility.", "zh": "感谢理解！我去更新一下任务单，方便大家看到。"}
+    ]
+  },
+  {
+    "id": "sc_21", "titleZh": "礼貌反对与方案辩论", "titleEn": "Disagreeing Professionally",
+    "phase": 3, "targetDay": 162, "category": "表达", "difficulty": 3,
+    "summary": "先共情肯定再提出不同观点，学会双面论证与理性达成共识。",
+    "partnerName": "Sophia", "partnerRole": "资深同事",
+    "keyPatterns": [
+      {"en": "I see your point, though I have a slight concern.", "zh": "我理解你的观点，不过我有一点小顾虑。"},
+      {"en": "On the one hand..., on the other hand...", "zh": "一方面……另一方面……"},
+      {"en": "What if we test a small pilot first?", "zh": "不如我们先小范围试点看看？"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "I think we should switch the whole system to a new vendor next month.", "zh": "我觉得我们下个月就该把整个系统切到新供应商。"},
+      {"speaker": "user", "en": "I see where you're coming from — the pricing is attractive. Still, moving everything at once feels risky.", "zh": "我理解你的出发点，价格确实很诱人；但一次性全切风险有点大。"},
+      {"speaker": "ai", "en": "Fair point, what alternative would you suggest?", "zh": "说得有道理，你有什么替代方案？"},
+      {"speaker": "user", "en": "On the one hand we want cost savings; on the other, reliability matters. What if we run a small pilot first?", "zh": "一方面我们想省成本，另一方面稳定性也重要。不如先做个小试点？"},
+      {"speaker": "ai", "en": "A two-week pilot on a low-risk service? That sounds pretty sensible.", "zh": "在低风险服务上试点两周？听起来很合理。"},
+      {"speaker": "user", "en": "Exactly. That way we can collect real data before committing.", "zh": "没错，这样我们在全面投入前就能拿到真实数据。"},
+      {"speaker": "ai", "en": "Let's draft the evaluation criteria together this afternoon.", "zh": "那我们今天下午一起起草评估标准吧。"},
+      {"speaker": "user", "en": "Deal! I'll share a quick outline before lunch.", "zh": "一言为定！午饭前我先发一版大纲给你。"}
+    ]
+  },
+  {
+    "id": "sc_22", "titleZh": "情绪倾诉与安慰朋友", "titleEn": "Sharing Feelings & Empathy",
+    "phase": 3, "targetDay": 168, "category": "表达", "difficulty": 3,
+    "summary": "精准表达焦虑、释然、成就感，并温暖自然地倾听和鼓励他人。",
+    "partnerName": "Mia", "partnerRole": "好朋友",
+    "keyPatterns": [
+      {"en": "I've been feeling a bit overwhelmed lately.", "zh": "我最近感觉压力有点大。"},
+      {"en": "That must have been really tough.", "zh": "那一定挺不容易的。"},
+      {"en": "Take it one step at a time.", "zh": "一步一步来就好。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "You look a bit tired today. Everything okay?", "zh": "你今天看起来有点累，一切都还好吗？"},
+      {"speaker": "user", "en": "Honestly, I've been feeling a bit overwhelmed juggling work and studying.", "zh": "说实话，同时兼顾工作和学习让我有点透不过气。"},
+      {"speaker": "ai", "en": "That's completely understandable. You've been pushing yourself really hard.", "zh": "太能理解了，你最近把自己逼得挺紧的。"},
+      {"speaker": "user", "en": "Thanks for saying that. Sometimes I worry I'm not progressing fast enough.", "zh": "谢谢你这么说，有时候我总担心自己进步不够快。"},
+      {"speaker": "ai", "en": "Look how far you've come in just a few months! You're having full conversations in English now.", "zh": "看看你这几个月走了多远！你现在已经能全程用英语聊天了。"},
+      {"speaker": "user", "en": "You're right — I guess I just need to be more patient and take it one step at a time.", "zh": "你说得对——我想我只是需要多点耐心，一步一步来。"},
+      {"speaker": "ai", "en": "Definitely. Wanna grab a hot drink and unwind for a bit?", "zh": "必须的。要不要去喝杯热饮放松一下？"},
+      {"speaker": "user", "en": "I'd love that. That would really lift my mood!", "zh": "太好了，这肯定能让我心情好起来！"}
+    ]
+  },
+  {
+    "id": "sc_23", "titleZh": "旅行深度攻略交流", "titleEn": "Sharing Travel Stories",
+    "phase": 3, "targetDay": 174, "category": "旅行", "difficulty": 3,
+    "summary": "用生动细节分享难忘旅行经历、美食体验与避坑建议。",
+    "partnerName": "Oliver", "partnerRole": "旅伴",
+    "keyPatterns": [
+      {"en": "What stood out to me most was...", "zh": "最让我印象深刻的是……"},
+      {"en": "It's totally worth the trip.", "zh": "绝对不虚此行。"},
+      {"en": "If I were you, I'd avoid peak hours.", "zh": "如果我是你，我会避开高峰期。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "How was your trip? Did it live up to the hype?", "zh": "你的旅行怎么样？像传说中那么棒吗？"},
+      {"speaker": "user", "en": "It turned out way better than I expected! What stood out most was the coastal hike.", "zh": "结果比我想象的好太多了！最难忘的是海岸徒步。"},
+      {"speaker": "ai", "en": "Any tips for someone going there for the first time?", "zh": "对第一次去的人有什么建议吗？"},
+      {"speaker": "user", "en": "If I were you, I'd go early in the morning to beat the crowds and the heat.", "zh": "如果我是你，我会一大早去，避开人流和高温。", "tip": "beat the crowds 是超实用的旅游口语“避开拥挤人群”。"},
+      {"speaker": "ai", "en": "Smart! How was the local food?", "zh": "聪明！当地美食怎么样？"},
+      {"speaker": "user", "en": "Incredible — especially the tiny family-run noodle shops near the harbor.", "zh": "超级惊艳——尤其是港口附近那些家庭经营的小面馆。"},
+      {"speaker": "ai", "en": "You're making me want to book a flight right now!", "zh": "你说的我都想立刻订机票了！"},
+      {"speaker": "user", "en": "Do it! I'll send you my list of favorite spots tonight.", "zh": "冲吧！今晚我把我最爱的清单发给你。"}
+    ]
+  },
+  {
+    "id": "sc_24", "titleZh": "谈论科技与未来观点", "titleEn": "Discussing Tech & Future Trends",
+    "phase": 3, "targetDay": 180, "category": "表达", "difficulty": 3,
+    "summary": "180 天毕业演练：围绕 AI 与终身学习展开有逻辑、有深度的自由讨论。",
+    "partnerName": "Ethan", "partnerRole": "行业伙伴",
+    "keyPatterns": [
+      {"en": "From my perspective, AI is a force multiplier.", "zh": "在我看来，AI 是能力放大器。"},
+      {"en": "It really depends on how people use it.", "zh": "这真的取决于人怎么用它。"},
+      {"en": "At the end of the day, judgment still matters.", "zh": "归根结底，判断力依然最重要。"}
+    ],
+    "turns": [
+      {"speaker": "ai", "en": "How do you think AI is changing the way people learn languages?", "zh": "你觉得 AI 正在怎么改变人们学语言的方式？"},
+      {"speaker": "user", "en": "It makes daily speaking practice accessible anytime, without the fear of making mistakes.", "zh": "它让随时随地练口语成为可能，也不用担心犯错尴尬。"},
+      {"speaker": "ai", "en": "Do you think it'll replace traditional teachers completely?", "zh": "你觉得它会完全取代传统老师吗？"},
+      {"speaker": "user", "en": "Not completely. From my perspective, AI is a great practice partner, while humans give real cultural context.", "zh": "不会完全取代。在我看来 AI 是极好的陪练，而真人能提供真实的文化语境。"},
+      {"speaker": "ai", "en": "That's a balanced take. What helped you improve the most over the past six months?", "zh": "这个观点很均衡。过去半年什么对你的进步帮助最大？"},
+      {"speaker": "user", "en": "Practicing a little bit every single day — even offline during my commute!", "zh": "每天坚持练一点点——哪怕通勤没网时也离线刷一会！"},
+      {"speaker": "ai", "en": "Huge respect! Congrats on reaching your six-month speaking goal.", "zh": "太佩服了！恭喜你达成半年口语无障碍目标。"},
+      {"speaker": "user", "en": "Thank you! Next up: mastering CET-6 vocabulary by the end of the year.", "zh": "谢谢！下一个目标：年底拿下六级全部词汇量。"}
+    ]
+  }
+]

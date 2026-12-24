@@ -1,0 +1,66 @@
+{
+  "dailyGoalDays": 180,
+  "vocabGoalDays": 365,
+  "phases": [
+    {
+      "id": 1,
+      "title": "阶段一 · 生存交流破冰",
+      "monthRange": "第 1–2 个月（第 1–60 天）",
+      "targetDays": 60,
+      "targetDailyNewWords": 20,
+      "targetWordCount": 1200,
+      "vocabTier": "daily",
+      "scenarioCount": 8,
+      "focus": "拿下最高频日常词、打招呼、点餐、问路、购物、打车等基础生存场景，敢张口表达完整句子。",
+      "milestoneCheck": "能不查词典完成 8 个日常生存场景对话，并掌握前 1,200 个核心高频词。"
+    },
+    {
+      "id": 2,
+      "title": "阶段二 · 流利生活与社交",
+      "monthRange": "第 3–4 个月（第 61–120 天）",
+      "targetDays": 120,
+      "targetDailyNewWords": 22,
+      "targetWordCount": 2500,
+      "vocabTier": "daily",
+      "scenarioCount": 16,
+      "focus": "补齐日常高频词并过渡到四级核心词，能顺畅闲聊、订酒店、看病、表达偏好与情绪、处理突发情况。",
+      "milestoneCheck": "完成全部生活与出行场景，能用英文连续交流 5–10 分钟，掌握 2,500+ 词。"
+    },
+    {
+      "id": 3,
+      "title": "阶段三 · 无障碍日常与职场交流",
+      "monthRange": "第 5–6 个月（第 121–180 天）",
+      "targetDays": 180,
+      "targetDailyNewWords": 22,
+      "targetWordCount": 3800,
+      "vocabTier": "cet4",
+      "scenarioCount": 24,
+      "focus": "攻克职场沟通、电话会议、面试、提出建议与观点讨论；180 天达成日常交流无障碍里程碑。",
+      "milestoneCheck": "24 个场景全部通关，能就生活、工作、时事自然发表观点并听懂常规语速对话。"
+    },
+    {
+      "id": 4,
+      "title": "阶段四 · 四级稳固与阅读拓展",
+      "monthRange": "第 7–9 个月（第 181–270 天）",
+      "targetDays": 270,
+      "targetDailyNewWords": 20,
+      "targetWordCount": 5200,
+      "vocabTier": "cet4",
+      "scenarioCount": 24,
+      "focus": "扫清全部四级核心词并开始滚动六级高频词，配合 AI 语境出题与自定义阅读话题巩固输出。",
+      "milestoneCheck": "四级核心词掌握率 ≥ 85%，词汇测验正确率稳定在 80% 以上。"
+    },
+    {
+      "id": 5,
+      "title": "阶段五 · 六级词汇冲刺与自由表达",
+      "monthRange": "第 10–12 个月（第 271–365 天）",
+      "targetDays": 365,
+      "targetDailyNewWords": 20,
+      "targetWordCount": 7150,
+      "vocabTier": "cet6",
+      "scenarioCount": 24,
+      "focus": "全面攻克六级进阶词汇，使用间隔重复消灭遗忘曲线盲区；一年达成六级词汇量目标。",
+      "milestoneCheck": "总掌握词汇突破 6,000–7,150 词，能顺畅阅读英文新闻、技术资料与深度访谈。"
+    }
+  ]
+}
